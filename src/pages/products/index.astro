@@ -2,7 +2,7 @@
 import { u } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import AdSlot from '../../components/AdSlot.astro';
-import site from '../../data/site.json';
+import site from '../../lib/site';
 import { getCollection } from 'astro:content';
 const lists = (await getCollection('lists')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
 ---

@@ -1,4 +1,4 @@
-import site from '../data/site.json';
+import site from './site';
 
 export interface Video { id: string; title: string; published: string; thumb: string; url: string }
 

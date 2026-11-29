@@ -1,4 +1,4 @@
-import site from '../data/site.json';
+import site from '../lib/site';
 
 // AdSense needs an ads.txt at the site root. Generated from the client id in site.json.
 export function GET() {

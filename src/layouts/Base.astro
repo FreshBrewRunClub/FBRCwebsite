@@ -1,7 +1,7 @@
 ---
 import { u } from '../lib/url';
 import '../styles/global.css';
-import site from '../data/site.json';
+import site from '../lib/site';
 interface Props { title?: string; description?: string; image?: string }
 const { title, description = site.tagline, image } = Astro.props;
 const fullTitle = title ? `${title} | ${site.title}` : `${site.title}: ${site.tagline}`;

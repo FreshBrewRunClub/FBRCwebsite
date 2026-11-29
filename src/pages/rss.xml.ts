@@ -1,5 +1,5 @@
 import rss from '@astrojs/rss';
-import site from '../data/site.json';
+import site from '../lib/site';
 import { getPosts, summarize } from '../lib/posts';
 
 export async function GET(context: { site: URL }) {
