@@ -9,7 +9,7 @@ const path = Astro.url.pathname;
 const nav = [
   { href: '/', label: 'Home' },
   { href: '/blog/', label: 'Blog' },
-  { href: '/products/', label: 'Gear I Use' },
+  { href: '/products/', label: 'Gear' },
   { href: '/contact/', label: 'Contact' },
 ];
 const rel = '/' + path.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/^\//, '');

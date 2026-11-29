@@ -2,17 +2,13 @@
 import { u } from '../lib/url';
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
-import ProductCard from '../components/ProductCard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import site from '../data/site.json';
 import { getPosts } from '../lib/posts';
 import { getLatestVideos } from '../lib/youtube';
-import { getCollection } from 'astro:content';
 
 const posts = (await getPosts()).slice(0, 6);
 const videos = await getLatestVideos(3);
-const featured = (await getCollection('products', p => p.data.featured))
-  .sort((a, b) => a.data.order - b.data.order).slice(0, 4);
 ---
 <Base>
   <div class="hero">
@@ -50,12 +46,15 @@ const featured = (await getCollection('products', p => p.data.featured))
     </div>
   </section>
 
-  {featured.length > 0 && (
-    <section>
-      <div class="wrap">
-        <div class="section-head"><h2>Gear I use</h2><a href={u("/products/")}>See all →</a></div>
-        <div class="grid">{featured.map(p => <ProductCard product={p} />)}</div>
+  <section>
+    <div class="wrap">
+      <div class="callout">
+        <div>
+          <h2>Gear I recommend</h2>
+          <p>Lists of the shoes, gear and coffee I actually use.</p>
+        </div>
+        <a class="btn" href={u('/products/')}>See the lists</a>
       </div>
-    </section>
-  )}
+    </div>
+  </section>
 </Base>

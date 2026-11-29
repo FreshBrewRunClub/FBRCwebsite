@@ -1,0 +1,40 @@
+---
+import { u } from '../../lib/url';
+import Base from '../../layouts/Base.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import site from '../../data/site.json';
+import { getCollection, render } from 'astro:content';
+import { formatDate } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const lists = await getCollection('lists');
+  return lists.map(list => ({ params: { slug: list.id }, props: { list } }));
+}
+const { list } = Astro.props;
+const { Content } = await render(list);
+const src = (s?: string) => s?.startsWith('/') ? u(s) : s;
+---
+<Base title={list.data.title} description={list.data.description}>
+  <article class="article">
+    <div class="wrap narrow">
+      <a href={u('/products/')}>← All lists</a>
+      <h1>{list.data.title}</h1>
+      {list.data.updated && <div class="meta">Updated {formatDate(list.data.updated)}</div>}
+      <div class="prose"><Content /></div>
+      <div class="product-list">
+        {list.data.items.map((it, i) => (
+          <div class="product-row">
+            {it.image ? <img src={src(it.image)} alt={it.name} loading="lazy" /> : <div class="ph" />}
+            <div>
+              <h3><span class="rank">{i + 1}.</span>{it.name}</h3>
+              {it.note && <p>{it.note}</p>}
+              <a class="btn" href={it.link} target="_blank" rel="sponsored noopener">{it.price ? `${it.price} at ` : 'Check price at '}{it.store ?? 'retailer'}</a>
+            </div>
+          </div>
+        ))}
+      </div>
+      <AdSlot slot={site.adsenseSlots.products} />
+      <p class="note">Some links on this page are affiliate links. If you buy through them I may earn a small commission at no extra cost to you. <a href={u('/disclosure/')}>Learn more</a>.</p>
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,27 @@
+---
+import { u } from '../../lib/url';
+import Base from '../../layouts/Base.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import site from '../../data/site.json';
+import { getCollection } from 'astro:content';
+const lists = (await getCollection('lists')).sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+---
+<Base title="Gear I Recommend" description="Lists of running shoes, gear and coffee that I actually use and recommend.">
+  <section>
+    <div class="wrap narrow">
+      <div class="section-head"><h2>Gear I recommend</h2></div>
+      <p class="note">Products I use and recommend. Some links are affiliate links, so I may earn a small commission if you buy, at no extra cost to you. <a href={u('/disclosure/')}>Details</a>.</p>
+      <div class="stream">
+        {lists.map(l => (
+          <div class="entry">
+            <h2><a href={u(`/products/${l.id}/`)}>{l.data.title}</a></h2>
+            {l.data.description && <p>{l.data.description}</p>}
+            <a href={u(`/products/${l.id}/`)}>See all {l.data.items.length} picks →</a>
+          </div>
+        ))}
+      </div>
+      {lists.length === 0 && <p>Lists coming soon.</p>}
+      <AdSlot slot={site.adsenseSlots.products} />
+    </div>
+  </section>
+</Base>

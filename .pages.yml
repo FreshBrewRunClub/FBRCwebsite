@@ -24,27 +24,30 @@ content:
       - { name: draft, label: Draft (hide from site), type: boolean, default: false }
       - { name: body, label: Post, type: rich-text }
 
-  - name: products
-    label: Gear I use
+  - name: lists
+    label: Product lists
     type: collection
-    path: src/content/products
+    path: src/content/lists
     filename: "{primary}.md"
     view:
-      fields: [name, category, featured]
+      fields: [title, updated]
     fields:
-      - { name: name, label: Product name, type: string, required: true }
-      - name: category
-        label: Category
-        type: select
-        options:
-          values: [Shoes, Apparel, Tech, Nutrition, Coffee, Recovery, Gear]
-      - { name: link, label: Affiliate link, type: string, required: true }
-      - { name: store, label: Store name (e.g. Amazon), type: string }
-      - { name: price, label: Price (optional), type: string }
-      - { name: image, label: Product image, type: image }
-      - { name: featured, label: Show on home page, type: boolean, default: false }
+      - { name: title, label: List title, type: string, required: true }
+      - { name: description, label: Short description, type: text }
+      - { name: updated, label: Last updated, type: date }
       - { name: order, label: Sort order (lower shows first), type: number, default: 100 }
-      - { name: body, label: Why I like it (one or two sentences), type: text }
+      - { name: body, label: Intro (optional), type: rich-text }
+      - name: items
+        label: Products
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Product name, type: string, required: true }
+          - { name: link, label: Affiliate link, type: string, required: true }
+          - { name: store, label: Store (e.g. Amazon), type: string }
+          - { name: price, label: Price (optional), type: string }
+          - { name: image, label: Image, type: image }
+          - { name: note, label: Why I like it, type: text }
 
   - name: site
     label: Site settings
@@ -68,4 +71,4 @@ content:
         fields:
           - { name: home, label: Home page, type: string }
           - { name: post, label: Blog posts, type: string }
-          - { name: products, label: Gear page, type: string }
+          - { name: products, label: Gear lists, type: string }

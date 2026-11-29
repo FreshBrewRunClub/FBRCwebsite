@@ -1,0 +1,35 @@
+---
+import { u } from '../../lib/url';
+import Base from '../../layouts/Base.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import site from '../../data/site.json';
+import { render } from 'astro:content';
+import { getPosts, formatDate } from '../../lib/posts';
+
+// Full posts, newest first, 10 per page: /blog/, /blog/2/, /blog/3/ ...
+export async function getStaticPaths({ paginate }) {
+  return paginate(await getPosts(), { pageSize: 10 });
+}
+const { page } = Astro.props;
+const entries = await Promise.all(page.data.map(async (post) => ({ post, Content: (await render(post)).Content })));
+---
+<Base title={page.currentPage > 1 ? `Blog, page ${page.currentPage}` : 'Blog'} description="Shoe reviews, running tips and gear from Fresh Brew Run Club.">
+  <div class="stream">
+    <div class="wrap narrow">
+      {entries.map(({ post, Content }, i) => (
+        <article class="entry">
+          <h2><a href={u(`/blog/${post.id}/`)}>{post.data.title}</a></h2>
+          <div class="meta">{formatDate(post.data.date)}</div>
+          {post.data.cover && <img src={post.data.cover.startsWith('/') ? u(post.data.cover) : post.data.cover} alt="" style="border-radius:12px;margin-bottom:20px" />}
+          <div class="prose"><Content /></div>
+          {i === 1 && <AdSlot slot={site.adsenseSlots.post} />}
+        </article>
+      ))}
+      <nav class="pager">
+        {page.url.prev ? <a href={page.url.prev}>← Newer posts</a> : <span />}
+        <span class="meta">Page {page.currentPage} of {page.lastPage}</span>
+        {page.url.next ? <a href={page.url.next}>Older posts →</a> : <span />}
+      </nav>
+    </div>
+  </div>
+</Base>

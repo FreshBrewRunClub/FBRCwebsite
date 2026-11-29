@@ -14,18 +14,22 @@ const posts = defineCollection({
   }),
 });
 
-const products = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/products' }),
+const lists = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/lists' }),
   schema: z.object({
-    name: z.string(),
-    category: z.string().default('Gear'),
-    image: z.string().optional(),
-    link: z.string().url(),
-    store: z.string().optional(),
-    price: z.string().optional(),
-    featured: z.boolean().default(false),
+    title: z.string(),
+    description: z.string().optional(),
     order: z.number().default(100),
+    updated: z.coerce.date().optional(),
+    items: z.array(z.object({
+      name: z.string(),
+      link: z.string(),
+      store: z.string().optional(),
+      price: z.string().optional(),
+      image: z.string().optional(),
+      note: z.string().optional(),
+    })).default([]),
   }),
 });
 
-export const collections = { posts, products };
+export const collections = { posts, lists };

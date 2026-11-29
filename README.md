@@ -8,7 +8,7 @@ Go to [app.pagescms.org](https://app.pagescms.org), sign in with GitHub and open
 
 Files live in:
 - `src/content/posts/` blog posts (Markdown)
-- `src/content/products/` recommended products
+- `src/content/lists/` product lists (affiliate links)
 - `src/data/site.json` site settings
 - `public/images/uploads/` uploaded images
 
