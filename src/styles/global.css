@@ -110,9 +110,9 @@ textarea { min-height: 160px; }
 .stream { padding: 40px 0 56px; }
 .stream .entry { padding: 40px 0; border-bottom: 1px solid var(--line); }
 .stream .entry:first-child { padding-top: 0; }
-.stream .entry h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 6px; }
-.stream .entry h2 a { color: var(--text); text-decoration: none; }
-.stream .entry h2 a:hover { text-decoration: underline; }
+.stream .entry > h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 6px; }
+.stream .entry > h2 a { color: var(--text); text-decoration: none; }
+.stream .entry > h2 a:hover { text-decoration: underline; }
 .stream .entry .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
 .pager { display: flex; justify-content: space-between; gap: 16px; padding-top: 32px; font-weight: 600; }
 
