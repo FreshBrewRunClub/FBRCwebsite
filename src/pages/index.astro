@@ -13,9 +13,11 @@ const videos = await getLatestVideos(3);
 <Base>
   <div class="hero">
     <div class="wrap">
+      <div class="hero-text">
       <span class="eyebrow">Running · Coffee · Gear</span>
       <h1>{site.title}</h1>
       <p>{site.intro}</p>
+      </div>
       <div class="btn-row">
         <a class="btn" href={`${site.youtubeUrl}?sub_confirmation=1`}>Subscribe on YouTube</a>
         <a class="btn ghost" href={u("/blog/")}>Read the blog</a>
@@ -24,7 +26,7 @@ const videos = await getLatestVideos(3);
   </div>
 
   {videos.length > 0 && (
-    <section>
+    <section class="first">
       <div class="wrap">
         <div class="section-head"><h2>Latest videos</h2><a href={site.youtubeUrl}>All videos →</a></div>
         <div class="grid">
