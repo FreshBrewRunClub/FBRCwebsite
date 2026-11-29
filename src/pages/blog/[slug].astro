@@ -1,0 +1,28 @@
+---
+import { u } from '../../lib/url';
+import Base from '../../layouts/Base.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import site from '../../data/site.json';
+import { render } from 'astro:content';
+import { getPosts, formatDate, summarize, firstImage } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map(post => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+<Base title={post.data.title} description={post.data.description ?? summarize(post.body)} image={post.data.cover ?? firstImage(post.body)}>
+  <article class="article">
+    <div class="wrap narrow">
+      <a href={u("/blog/")}>← All posts</a>
+      <h1>{post.data.title}</h1>
+      <div class="meta">{formatDate(post.data.date)}</div>
+      {post.data.cover && <img src={post.data.cover} alt="" style="border-radius:12px;margin-bottom:24px" />}
+      <div class="prose"><Content /></div>
+      <AdSlot slot={site.adsenseSlots.post} />
+      <p class="note">Some links on this site are affiliate links. If you buy through them I may earn a small commission at no extra cost to you. <a href={u("/disclosure/")}>Learn more</a>.</p>
+    </div>
+  </article>
+</Base>

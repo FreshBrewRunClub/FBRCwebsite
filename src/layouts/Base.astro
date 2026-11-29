@@ -1,0 +1,60 @@
+---
+import { u } from '../lib/url';
+import '../styles/global.css';
+import site from '../data/site.json';
+interface Props { title?: string; description?: string; image?: string }
+const { title, description = site.tagline, image } = Astro.props;
+const fullTitle = title ? `${title} | ${site.title}` : `${site.title}: ${site.tagline}`;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/', label: 'Home' },
+  { href: '/blog/', label: 'Blog' },
+  { href: '/products/', label: 'Gear I Use' },
+  { href: '/contact/', label: 'Contact' },
+];
+const rel = '/' + path.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/^\//, '');
+const isActive = (href: string) => href === '/' ? rel === '/' : rel.startsWith(href);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={new URL(path, Astro.site)} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  {image && <meta property="og:image" content={image} />}
+  <link rel="alternate" type="application/rss+xml" title={site.title} href={u("/rss.xml")} />
+  <link rel="icon" href={u("/favicon.svg")} type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  {site.adsenseClientId && (
+    <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClientId}`} crossorigin="anonymous"></script>
+  )}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href={u("/")}><span class="brand-mark">FBRC</span>{site.title}</a>
+      <nav class="nav">
+        {nav.map(n => <a href={u(n.href)} aria-current={isActive(n.href) ? 'page' : undefined}>{n.label}</a>)}
+      </nav>
+    </div>
+  </header>
+  <main><slot /></main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© {new Date().getFullYear()} {site.title}</span>
+      <span>
+        <a href={site.youtubeUrl}>YouTube</a>{" "}
+        {site.instagramUrl && <> · <a href={site.instagramUrl}>Instagram</a></>}
+        {site.stravaUrl && <> · <a href={site.stravaUrl}>Strava</a></>}
+        · <a href={u("/disclosure/")}>Affiliate disclosure</a> · <a href={u("/privacy/")}>Privacy</a> · <a href={u("/rss.xml")}>RSS</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

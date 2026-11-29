@@ -1,0 +1,71 @@
+# Editor config for Pages CMS (https://app.pagescms.org). Log in with GitHub and pick this repo.
+media:
+  input: public/images/uploads
+  output: /images/uploads
+
+content:
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: src/content/posts
+    filename: "{primary}.md"
+    view:
+      fields: [title, date, draft]
+      sort: [date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - { name: description, label: Short summary (optional), type: text }
+      - { name: cover, label: Cover image, type: image }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: draft, label: Draft (hide from site), type: boolean, default: false }
+      - { name: body, label: Post, type: rich-text }
+
+  - name: products
+    label: Gear I use
+    type: collection
+    path: src/content/products
+    filename: "{primary}.md"
+    view:
+      fields: [name, category, featured]
+    fields:
+      - { name: name, label: Product name, type: string, required: true }
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [Shoes, Apparel, Tech, Nutrition, Coffee, Recovery, Gear]
+      - { name: link, label: Affiliate link, type: string, required: true }
+      - { name: store, label: Store name (e.g. Amazon), type: string }
+      - { name: price, label: Price (optional), type: string }
+      - { name: image, label: Product image, type: image }
+      - { name: featured, label: Show on home page, type: boolean, default: false }
+      - { name: order, label: Sort order (lower shows first), type: number, default: 100 }
+      - { name: body, label: Why I like it (one or two sentences), type: text }
+
+  - name: site
+    label: Site settings
+    type: file
+    path: src/data/site.json
+    format: json
+    fields:
+      - { name: title, label: Site title, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: intro, label: Home page intro, type: text }
+      - { name: youtubeUrl, label: YouTube URL, type: string }
+      - { name: youtubeChannelId, label: YouTube channel ID, type: string }
+      - { name: instagramUrl, label: Instagram URL, type: string }
+      - { name: stravaUrl, label: Strava URL, type: string }
+      - { name: contactEmail, label: Contact email (shown if no form), type: string }
+      - { name: contactFormEndpoint, label: Contact form endpoint (Formspree URL), type: string }
+      - { name: adsenseClientId, label: AdSense publisher ID (ca-pub-...), type: string }
+      - name: adsenseSlots
+        label: AdSense ad unit IDs
+        type: object
+        fields:
+          - { name: home, label: Home page, type: string }
+          - { name: post, label: Blog posts, type: string }
+          - { name: products, label: Gear page, type: string }

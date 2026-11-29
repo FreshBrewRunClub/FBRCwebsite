@@ -1,0 +1,10 @@
+---
+import { u } from '../lib/url';
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page not found">
+  <section><div class="wrap narrow">
+    <h2>That page went for a run</h2>
+    <p>It isn't here. Try the <a href={u("/blog/")}>blog</a> or head back <a href={u("/")}>home</a>.</p>
+  </div></section>
+</Base>

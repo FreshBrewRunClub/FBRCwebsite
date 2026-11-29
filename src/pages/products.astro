@@ -1,0 +1,39 @@
+---
+import { u } from '../lib/url';
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import site from '../data/site.json';
+import { getCollection } from 'astro:content';
+const products = (await getCollection('products')).sort((a, b) => a.data.order - b.data.order || a.data.name.localeCompare(b.data.name));
+const categories = [...new Set(products.map(p => p.data.category))];
+---
+<Base title="Gear I Use" description="Running shoes, gear and coffee that I actually use and recommend.">
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>Gear I use</h2></div>
+      <p class="note" style="margin-bottom:24px">These are products I use and recommend. Some links are affiliate links, which means I may earn a small commission if you buy, at no extra cost to you. <a href={u("/disclosure/")}>Details</a>.</p>
+      {categories.length > 1 && (
+        <div class="chips" id="filters">
+          <button class="chip" aria-pressed="true" data-cat="">All</button>
+          {categories.map(c => <button class="chip" aria-pressed="false" data-cat={c}>{c}</button>)}
+        </div>
+      )}
+      <div class="grid" id="products">
+        {products.map(p => <div data-cat={p.data.category} style="display:contents"><ProductCard product={p} /></div>)}
+      </div>
+      {products.length === 0 && <p>Recommendations coming soon.</p>}
+      <AdSlot slot={site.adsenseSlots.products} />
+    </div>
+  </section>
+  <script is:inline>
+    const f = document.getElementById('filters');
+    if (f) f.addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      f.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      document.querySelectorAll('#products > [data-cat]').forEach(el => {
+        el.style.display = !b.dataset.cat || el.dataset.cat === b.dataset.cat ? 'contents' : 'none';
+      });
+    });
+  </script>
+</Base>

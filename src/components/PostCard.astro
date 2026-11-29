@@ -1,0 +1,16 @@
+---
+import { u } from '../lib/url';
+import { formatDate, summarize, firstImage } from '../lib/posts';
+const { post } = Astro.props;
+const raw = post.data.cover ?? firstImage(post.body);
+const img = raw?.startsWith('/') ? u(raw) : raw;
+const desc = post.data.description ?? summarize(post.body);
+---
+<a class="card" href={u(`/blog/${post.id}/`)}>
+  {img ? <img class="thumb" src={img} alt="" loading="lazy" /> : <div class="thumb" />}
+  <div class="body">
+    <span class="meta">{formatDate(post.data.date)}</span>
+    <h3>{post.data.title}</h3>
+    <p>{desc}</p>
+  </div>
+</a>

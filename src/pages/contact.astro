@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+---
+<Base title="Contact" description="Get in touch with Fresh Brew Run Club.">
+  <section>
+    <div class="wrap narrow">
+      <div class="section-head"><h2>Contact</h2></div>
+      <p>Questions, gear suggestions or brand partnerships, send a note and I'll get back to you.</p>
+      {site.contactFormEndpoint ? (
+        <form class="contact" action={site.contactFormEndpoint} method="POST">
+          <label>Name <input name="name" required autocomplete="name" /></label>
+          <label>Email <input type="email" name="email" required autocomplete="email" /></label>
+          <label>Message <textarea name="message" required></textarea></label>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      ) : site.contactEmail ? (
+        <p><a class="btn" href={`mailto:${site.contactEmail}`}>Email me</a></p>
+      ) : (
+        <p>You can also reach me through <a href={site.youtubeUrl}>YouTube</a>.</p>
+      )}
+    </div>
+  </section>
+</Base>

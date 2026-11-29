@@ -1,0 +1,15 @@
+---
+import { u } from '../lib/url';
+const { product } = Astro.props;
+const d = product.data;
+const img = d.image?.startsWith('/') ? u(d.image) : d.image;
+---
+<a class="card" href={d.link} target="_blank" rel="sponsored noopener">
+  {img ? <img class="thumb" src={img} alt={d.name} loading="lazy" style="object-fit:contain;background:#fff" /> : <div class="thumb" />}
+  <div class="body">
+    <span class="tag">{d.category}</span>
+    <h3>{d.name}</h3>
+    {product.body && <p>{product.body.trim()}</p>}
+    <span class="cta">{d.price ? `${d.price} · ` : ''}{d.store ? `Check price at ${d.store}` : 'Check price'} →</span>
+  </div>
+</a>
