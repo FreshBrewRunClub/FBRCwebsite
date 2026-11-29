@@ -33,9 +33,13 @@ for (const it of items) {
   const date = String(it['wp:post_date']).slice(0, 10);
   let html = String(it['content:encoded'] ?? '');
   // WordPress YouTube embeds come through as bare URLs or [embed] shortcodes; turn them into iframes.
+  html = html.replace(/\[youtube[ =]+[^\]]*?(?:v=|youtu\.be\/)([\w-]{11})[^\]]*\]/g,
+    (_m, id) => `<iframe src="https://www.youtube.com/embed/${id}" allowfullscreen loading="lazy"></iframe>`);
   html = html.replace(/(?:\[embed\])?\s*(https?:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})[^\s<\[]*)\s*(?:\[\/embed\])?/g,
     (_m, _u, id) => `<iframe src="https://www.youtube.com/embed/${id}" allowfullscreen loading="lazy"></iframe>`);
   html = html.replace(/<!--[\s\S]*?-->/g, '');
+  // Point links to old posts at their new /blog/<slug>/ address.
+  html = html.replace(/https?:\/\/freshbrewrunclub\.(?:wordpress\.)?com\/\d{4}\/\d{2}\/\d{2}\/([\w-]+)\/?/g, '/blog/$1/');
   const body = td.turndown(html).replace(/\n{3,}/g, '\n\n').trim();
   const metas = [].concat(it['wp:postmeta'] ?? []);
   const thumbId = metas.find(m => m['wp:meta_key'] === '_thumbnail_id')?.['wp:meta_value'];
