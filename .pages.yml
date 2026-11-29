@@ -11,10 +11,7 @@ content:
     filename: "{primary}.md"
     view:
       fields: [title, date, draft]
-      sort: [date]
-      default:
-        sort: date
-        order: desc
+      default: { sort: date, order: desc }
     fields:
       - { name: title, label: Title, type: string, required: true }
       - { name: date, label: Date, type: date, required: true }
@@ -72,3 +69,7 @@ content:
           - { name: home, label: Home page, type: string }
           - { name: post, label: Blog posts, type: string }
           - { name: products, label: Gear lists, type: string }
+
+settings:
+  content:
+    merge: true

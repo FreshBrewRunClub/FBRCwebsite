@@ -22,3 +22,8 @@ npm run dev
 ## Importing from WordPress
 
 `node scripts/import-wordpress.mjs path/to/export.xml`
+
+## Publishing from Google Docs
+
+`google-docs/PublishToWebsite.gs` is an Apps Script that adds a **Website** menu to a Google Doc
+(Publish post / Save as draft). Setup steps are at the top of the file.
