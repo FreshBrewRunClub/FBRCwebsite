@@ -8,7 +8,7 @@ tags: ["Advice","best","Detroit","Metro Detroit","path","places","run","runner",
 
 Trying to run in isolated solitude? Among the hustle and bustle of a city? On a trail scattered with wild turkeys? Or maybe on an old rail line, surroundings with art? In the Detroit area, there is something for every runner. Here's a few of my personal best places to run in Metro Detroit.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/eba05-downtown-1.jpeg?w=1024&amp;h=683" alt="Downtown Detroit, MI" class="wp-image-235" title="Downtown Detroit"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/eba05-downtown-1.jpeg" alt="Downtown Detroit, MI" class="wp-image-235" title="Downtown Detroit"></figure>
 
 ### Stony Creek
 
@@ -46,7 +46,7 @@ Trying to run in isolated solitude? Among the hustle and bustle of a city? On a 
 
 [Detroit, MI.](https://www.belleisleconservancy.org/belle-isle-park-attractions) This island in the middle of the Detroit River has so much to offer. Stunning views, a spot to grill, an aquarium, a tropical greenhouse, a maritime museum, a driving range and the field where I struck out in kickball. It's also a great place to run, with all kinds of nature, the river and skyline views that you can't get anywhere else.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/1975a-belle-isle.jpg?w=1024&amp;h=683" alt="The view from Belle Isle, Detroit, MI." class="wp-image-236" title="The view from Belle Isle, Detroit, MI."></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/1975a-belle-isle.jpg" alt="The view from Belle Isle, Detroit, MI." class="wp-image-236" title="The view from Belle Isle, Detroit, MI."></figure>
 
 Where do you think are the best places to run in Metro Detroit?
 

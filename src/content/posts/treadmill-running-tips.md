@@ -26,4 +26,4 @@ To help me stay motivated, I wrote down my goal 5K time and stuck it to the wall
 
 Those are a few of my treadmill running tips. If you want the full list, check out my video! Do you have some treadmill running tips of your own? Leave them in a comment below!
 
-Watch my other videos [here](https://freshbrewrunclub.wordpress.com/category/youtube/).
+Watch my other videos [here](/blog/).

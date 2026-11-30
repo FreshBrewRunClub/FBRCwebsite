@@ -12,7 +12,7 @@ Personally I was not a fan; after about 100 miles, I retired it because it seeme
 
 Well, Nike is back with an update that appears like it might be directly addressing those issues with the Nike Infinity React 2.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/1be9b-nike-infinty-react-2.png" alt="Nike Infinity React 2" class="wp-image-496"><figcaption>Via <a href="https://www.instagram.com/rungearrun/">Run Gear Run</a></figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/1be9b-nike-infinty-react-2.png" alt="Nike Infinity React 2" class="wp-image-496"><figcaption>Via <a href="https://www.instagram.com/rungearrun/">Run Gear Run</a></figcaption></figure>
 
 ### New Features
 
@@ -26,7 +26,7 @@ At first glance, the Nike Infinity React 2 has some major updates. The upper loo
 
 The biggest change I can see to the Nike Infinity React 2 comes in the heel area, where a new padded collar should help lock the heel into the shoe and prevent the previous issue of sliding around too much, and reduce the chafing the heel.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/bd738-infinity-react-2-heel.jpg?w=1024&amp;h=956" alt="Nike Infinity React 2" class="wp-image-498"><figcaption>Via <a href="https://www.instagram.com/rungearrun/">Run Gear Run</a></figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/bd738-infinity-react-2-heel.jpg" alt="Nike Infinity React 2" class="wp-image-498"><figcaption>Via <a href="https://www.instagram.com/rungearrun/">Run Gear Run</a></figcaption></figure>
 
 ### Similarities
 
@@ -46,6 +46,6 @@ The reactions online has been pretty positive so far. A few notables:
 
 [According to Nike](https://news.nike.com/news/nike-react-infinity-run-2-nike-zoomx-invincible-run-official-images-and-release-date), the official global release date for the Infinity React 2 is January 7th! Official image below:
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/c1ca1-nike-infinity-react-2.jpg?w=1024&amp;h=732" alt="Nike Infinity React 2" class="wp-image-621"><figcaption>Nike Infinity React 2</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/c1ca1-nike-infinity-react-2.jpg" alt="Nike Infinity React 2" class="wp-image-621"><figcaption>Nike Infinity React 2</figcaption></figure>
 
 What do you think about the shoe? Leave a comment!

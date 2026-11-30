@@ -6,7 +6,7 @@ tags: []
 
 Spring is finally here, so I wanted to showcase some of my favorite running gear for the season. Now, not all of this is brand new or top of the line, but rather things that I find useful, durable and valuable for running during the spring months. The Fresh Brew Run Club is based in Michigan where the weather can be unpredictable, so it is important to wear the right gear.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/d94fd-sequence-01.00_11_24_10.still003.png?w=1024&amp;h=576" alt="" class="wp-image-2407"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/d94fd-sequence-01.00_11_24_10.still003.png" alt="" class="wp-image-2407"></figure>
 
 ## Spring Running Shoes
 

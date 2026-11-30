@@ -18,11 +18,11 @@ Nike typically operates in two-year cycles, first updating the upper, then redes
 
 Check out the first official images of the Nike React Miler 2, via rungearrun below, and [give them a follow on Instagram](https://www.instagram.com/rungearrun/) for more:
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/5100c-141408529_409179783631328_5523530080661742925_n.jpg?w=1024&amp;h=1024" alt="Nike React Miler 2" class="wp-image-730"><figcaption>Nike React Miler 2 via @rungearrun</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/5100c-141408529_409179783631328_5523530080661742925_n.jpg" alt="Nike React Miler 2" class="wp-image-730"><figcaption>Nike React Miler 2 via @rungearrun</figcaption></figure>
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/58e7f-142062697_429603301806198_1511727766761551425_n.jpg?w=1024&amp;h=1024" alt="Nike React Miler 2" class="wp-image-731"><figcaption>Nike React Miler 2 via @rungearrun</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/58e7f-142062697_429603301806198_1511727766761551425_n.jpg" alt="Nike React Miler 2" class="wp-image-731"><figcaption>Nike React Miler 2 via @rungearrun</figcaption></figure>
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/dc247-141272719_122487603064913_5228041797970697936_n.jpg?w=1024&amp;h=1024" alt="Nike React Miler 2" class="wp-image-732"><figcaption>Nike React Miler 2 via @rungearrun</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/dc247-141272719_122487603064913_5228041797970697936_n.jpg" alt="Nike React Miler 2" class="wp-image-732"><figcaption>Nike React Miler 2 via @rungearrun</figcaption></figure>
 
 ## Release Date
 

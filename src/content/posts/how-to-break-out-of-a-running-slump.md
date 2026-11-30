@@ -8,7 +8,7 @@ tags: ["Advice","run","runner","running","slump","training"]
 
 Not every run is sunshine and rainbows. Sometimes its a bad day, and other times it can feel like a bad week, or even a bad month. Running slumps happen to even the best runners, but they don't have to last forever. Here's a few simple tips for how to break out of a running slump.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/729a6-isaac-wendland-7dczgkyp8vw-unsplash.jpg?w=1024&amp;h=470" alt="Man running by the mountains" class="wp-image-341"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/729a6-isaac-wendland-7dczgkyp8vw-unsplash.jpg" alt="Man running by the mountains" class="wp-image-341"></figure>
 
 ### Take a Break
 
@@ -20,7 +20,7 @@ Running is as much of a mental sport as it is physical, so if you're brain isn't
 
 ### Check Your Shoes
 
-Shoes are a runner's most important [tool](https://freshbrewrunclub.wordpress.com/category/reviews/). While many people take pride in wearing a pair of trainers into the ground like a 1998 Honda Civic, it's important to make sure your shoes are in good shape. Replacing them with a fresh pair can be the change needed to bring the bounce back into your step. Plus, who doesn't love lacing up a pair of fresh shoes and hitting the road? As the adage goes, "Look good, feel good, run good."
+Shoes are a runner's most important [tool](/blog/). While many people take pride in wearing a pair of trainers into the ground like a 1998 Honda Civic, it's important to make sure your shoes are in good shape. Replacing them with a fresh pair can be the change needed to bring the bounce back into your step. Plus, who doesn't love lacing up a pair of fresh shoes and hitting the road? As the adage goes, "Look good, feel good, run good."
 
 ### Balance Your Diet
 

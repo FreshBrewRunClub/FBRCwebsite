@@ -20,7 +20,7 @@ Pulling these shoes out of the box, the first thing that struck me was the size 
 
 For my first run, I ran four miles at a relatively easy pace. I planned to run at 8:30, but I ended up in the 8:15 range, because I kept catching myself running faster than my goal pace without realizing it. The first thing I noticed was the cushion. You really can feel a huge difference between this shoe and others, even other shoes with ZoomX like the Pegasus Turbo. I also immediately noticed that when I landed and pushed off, the shoe almost assisted in rolling from heel/midfoot to the toe. It reminded me of the Nike Vaporfly, which relies on a carbon fiber plate to "spring" you forward. I'm not sure how long the Invincible will be able to do this, with the pliable foam, but it was noticeable right from the start of my run.
 
-<figure class="wp-block-image size-large"><img src="http://freshbrewrunclub.wordpress.com/wp-content/uploads/2021/03/669c7-2021-03-10-08.36.23-1024x768-1.jpg" alt="Nike ZoomX Invincible" class="wp-image-877"><figcaption>Nike ZoomX Invicible</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2021/03/669c7-2021-03-10-08.36.23-1024x768-1.jpg" alt="Nike ZoomX Invincible" class="wp-image-877"><figcaption>Nike ZoomX Invicible</figcaption></figure>
 
 I've also had some knee soreness lately, but I didn't feel any on my run. Could be the result of a small sample size of one run, but these at least didn't hurt my knee. After reviewing the slow motion footage, however, I did notice a decent amount of lateral (side to side) flexing in the shoe, especially when I go around corners. This leads me to believe this might not be the next great stability running shoe. Something to keep an eye on.
 

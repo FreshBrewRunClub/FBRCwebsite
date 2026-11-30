@@ -6,7 +6,7 @@ tags: ["foot types","Gear","how to","nike","run","runner","running","running sho
 
 When it comes to buying running shoes, it's important to find a pair that fits your specific needs. Here are a few tips for how to buy the right running shoes.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/36bb6-screen-shot-2023-01-22-at-8.05.21-pm.png" alt="Nike ZoomX Invincible 3 running shoe" class="wp-image-2226"><figcaption class="wp-element-caption">Nike ZoomX Invincible 3</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/36bb6-screen-shot-2023-01-22-at-8.05.21-pm.png" alt="Nike ZoomX Invincible 3 running shoe" class="wp-image-2226"><figcaption class="wp-element-caption">Nike ZoomX Invincible 3</figcaption></figure>
 
 ## Determine your foot type
 
@@ -30,4 +30,4 @@ If you're a heel striker (when your heel hits the ground first in your stride) l
 
 Don't be afraid to try on multiple pairs of shoes to find the best fit and comfort for you. It's also important to note that different brands and styles may fit differently, so it's always a good idea to try a few different options. If a store allows you to take your shoes out for a run around the block, do it! The best way to gauge the comfort of your running shoes is to actually run in them. A shoe might feel great while walking the aisles of a store, but they can feel completely different while running.
 
-These are a few of my recommendations for how to buy the right running shoes. Be sure to subscribe to [The Fresh Brew Run Club on YouTube](https://www.youtube.com/@FreshBrewRunClub) for tips, shoe reviews, weekly running vlogs and so much more, all from the perspective of an average runner. Also check out my [previous reviews](https://freshbrewrunclub.wordpress.com/category/gear/). Happy running!
+These are a few of my recommendations for how to buy the right running shoes. Be sure to subscribe to [The Fresh Brew Run Club on YouTube](https://www.youtube.com/@FreshBrewRunClub) for tips, shoe reviews, weekly running vlogs and so much more, all from the perspective of an average runner. Also check out my [previous reviews](/blog/). Happy running!

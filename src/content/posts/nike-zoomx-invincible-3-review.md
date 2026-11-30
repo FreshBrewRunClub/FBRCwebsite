@@ -8,7 +8,7 @@ tags: ["Gear","Invincible 3","nike","Nike Invincible","Nike Invincible 3","Nike 
 
 The Nike Invincible line of running shoes has been a fan favorite for several years now. [First introduced](/blog/nike-zoomx-invincible-review-first-reaction/) in 2021, this cushioned shoe became a staple of easy runs, long runs and even marathons for thousands of runners. The Invincible 2 was essentially the same shoe, just with a slightly tweaked upper, but the third version is a complete redesign. Upon release, there have been many thoughts, both positive and very negative. To clear things up, I took the Nike ZoomX Invincible 3 for a couple runs and gave my thoughts.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/719b4-182fe5e0-2ac1-4dae-a4db-8afa54ca71a1-1-edited.png?w=1024&amp;h=576" alt="Nike ZoomX Invincible 3" class="wp-image-2362"><figcaption class="wp-element-caption">Nike ZoomX Invincible 3</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/719b4-182fe5e0-2ac1-4dae-a4db-8afa54ca71a1-1-edited.png" alt="Nike ZoomX Invincible 3" class="wp-image-2362"><figcaption class="wp-element-caption">Nike ZoomX Invincible 3</figcaption></figure>
 
 Check out my full video review here:
 
@@ -22,23 +22,23 @@ I tried not to read too much into the reviews. My perspective is often different
 
 The redesign of this shoe starts with the outsole, which is now a two-piece construction. It has small nubs on the bottom which provide decent traction, although I would not recommend using these in the snow.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/1cfc2-img_6036-edited.png?w=1024&amp;h=576" alt="Nike ZoomX Invincible 3 Outsole" class="wp-image-2365"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/1cfc2-img_6036-edited.png" alt="Nike ZoomX Invincible 3 Outsole" class="wp-image-2365"></figure>
 
 The midsole still has a ton of ZoomX foam, but has a sort of "cut out" design that might help to cut down on the weight of this shoe. Overall, this is still a pretty heavy shoe, but if you are using it for long/easy runs it won't be an issue. It isn't a racing shoe, although I did run my marathon PR in the Invincible 1 last spring.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/f0263-img_6037-edited.png?w=1024&amp;h=576" alt="Nike ZoomX Invincible 3 Midsole" class="wp-image-2367"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/f0263-img_6037-edited.png" alt="Nike ZoomX Invincible 3 Midsole" class="wp-image-2367"></figure>
 
 ### Upper
 
 The upper is also totally redesigned. The FlyKnit material on the top appears to be thinner and possibly more breathable than the tightly woven previous versions. It's 20 degrees F here, so I can't be sure, but subscribe to [my YouTube channel](https://www.youtube.com/freshbrewrunclub) and I'll report back when the weather get's warmer. Nike also took out a lot of padding around the heel collar both on the inside (I talk about possible issues with this below) and the outside (for some reason the previous versions had a ton of padding on the outside. Maybe to protect from bear traps?) The laces are back to a more stretchy material and actually sort of short, so hang on to your old laces. Finally, the design looks a bit sleeker, with some sharp contours, as opposed to the smoother look of the previous designs.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/b77d6-img_6034-edited.png?w=1024&amp;h=640" alt="" class="wp-image-2370"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/b77d6-img_6034-edited.png" alt="" class="wp-image-2370"></figure>
 
 ## Does the Invincible 3 have a heel slip problem?
 
 This is the number one complaint with the Nike ZoomX Invincible 3 - the heel slip. This is basically when your heel slides around in the shoe because it isn't locked into place by the heel collar. Many runners were complaining about this, and right out of the gate, I noticed it too.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/ae00e-img_6030-edited.png?w=1024&amp;h=576" alt="" class="wp-image-2373"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/ae00e-img_6030-edited.png" alt="" class="wp-image-2373"></figure>
 
 Now, it wasn't as pronounced as the Nike Infinity React, which made me feel like I was running in sand, but it was enough to make me retie my shoes using all the shoelace eyelets in order to fully secure my foot. After making that adjustment, I can absolutely say the heel slip is not an issue. My shoes are tied a little tighter than I prefer and it took some getting used to, but there is no heel slip. A commenter on my video also suggested a runner's knot, which is something I haven't tried, but might help as well.
 
@@ -70,7 +70,7 @@ Yes, the Nike ZoomX Invincible is true to size. I have seen some comments online
 
 Overall this isn't a bad shoe. I think some of the initial wildly positive reviews (from people who seemingly got the shoe for free...) were a bit exaggerated, as well as some of the wildly negative reviews that mentioned the heel slip. A quick adjustment to the laces should take care of that issue. Now, should I have to lace my shoes in a completely new way on a shoe that costs $180? No, probably not. Is it a bit disappointing that the shoe doesn't feel quite as soft as the original two versions? Yes, it is.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/6d11e-img_6029-2.png?w=1024&amp;h=768" alt="" class="wp-image-2374"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/6d11e-img_6029-2.png" alt="" class="wp-image-2374"></figure>
 
 At the end of the day, I will not be sending this back, but rather running in this for 300-400 miles because that's what I do with all my shoes. But in the meantime, I will have my eyes peeled for possible alternates, such as the New Balance Fresh Foam X More V4 or the Asics Novablast 3.
 

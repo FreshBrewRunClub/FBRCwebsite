@@ -42,7 +42,7 @@ The winner for Running Tech of the Year goes to the [Whoop Strap](https://www.wh
 
 The winner for the Fresh Brew Second Place Finish of the year goes to me, for my second-place finish at the Volkslaufe 10K in July this past year. It's my awards show after all, right? Congrats to me. [out my vlog here](<\<iframe src=>).
 
-<figure class="aligncenter size-large is-resized"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/3ec13-screen-shot-2021-12-27-at-2.26.08-pm.png" alt="Volkslaufe Trophy" class="wp-image-1753" width="555" height="370"></figure>
+<figure class="aligncenter size-large is-resized"><img src="/images/wp/2023/08/3ec13-screen-shot-2021-12-27-at-2.26.08-pm.png" alt="Volkslaufe Trophy" class="wp-image-1753" width="555" height="370"></figure>
 
 ## Coffee Shop of the Year
 
@@ -52,11 +52,11 @@ This is the Fresh BREW Run Club after all, so the award for the 2021 Coffee Shop
 
 The 2021 Fresh Brew Coffee Brew of the year goes to [Nespresso's Intenso coffee](https://www.nespresso.com/us/en/order/capsules/vertuo/intenso-vertuo-coffee-pods). I am a big fan of Nespresso, and in my opinion, this is their best work. It's bold, pairs well with a little splash of creamer and will give you that caffeine boost needed to power through a long run. Congratulations, Intenso.
 
-<figure class="aligncenter size-large is-resized"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/c942b-screen-shot-2021-12-27-at-2.41.09-pm-1.png" alt="Nespresso Intenso coffee" class="wp-image-1758" width="519" height="294"><figcaption>Via Nespresso</figcaption></figure>
+<figure class="aligncenter size-large is-resized"><img src="/images/wp/2023/08/c942b-screen-shot-2021-12-27-at-2.41.09-pm-1.png" alt="Nespresso Intenso coffee" class="wp-image-1758" width="519" height="294"><figcaption>Via Nespresso</figcaption></figure>
 
 ## Brew of the Year (Beer)
 
-<figure class="alignright size-full is-resized"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/fdefb-screen-shot-2021-12-27-at-2.44.07-pm.png" alt="" class="wp-image-1760" width="367" height="368"></figure>
+<figure class="alignright size-full is-resized"><img src="/images/wp/2023/08/fdefb-screen-shot-2021-12-27-at-2.44.07-pm.png" alt="" class="wp-image-1760" width="367" height="368"></figure>
 
 For after your run, the 2021 Beer Brew of the Year goes to the [Mr. Blue Sky Raspberry from Griffin Claw.](https://shop.griffinclawbrewingcompany.com/product/mr-bluesky-raspberry-rapsberry-wheat-ale-4-pack/) This Wheat Ale is a spin on their popular original Mr. Blue Sky, but this time with a raspberry twist. Perfect for a hot summer day in the backyard, or on a patio somewhere. Buy it here.
 
@@ -64,7 +64,7 @@ For after your run, the 2021 Beer Brew of the Year goes to the [Mr. Blue Sky Ras
 
 The Fresh Brew Run Club Runner of the Year award for 2021 goes to Craig Engles. The FBRC is all about having fun, good vibes, and cracking some jokes, and Craig embodies this mentality. Funny, honest and quite fast, it was great seeing Craig get some national exposure to people outside of the running world (such as his [on Pardon My Take](<\<iframe src=>)). The kind of runner you want to crack a fresh brew with.
 
-<figure class="aligncenter size-large is-resized"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/dcd33-screen-shot-2021-12-27-at-2.39.46-pm.png" alt="Craig Engels on Pardon My Take podcast" class="wp-image-1755" width="599" height="335"><figcaption>Via Pardon My Take on YouTube</figcaption></figure>
+<figure class="aligncenter size-large is-resized"><img src="/images/wp/2023/08/dcd33-screen-shot-2021-12-27-at-2.39.46-pm.png" alt="Craig Engels on Pardon My Take podcast" class="wp-image-1755" width="599" height="335"><figcaption>Via Pardon My Take on YouTube</figcaption></figure>
 
 ## Shoe of the Year
 

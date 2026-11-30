@@ -10,4 +10,4 @@ Don't forget to like and [subscribe](https://www.youtube.com/channel/UCCoonI_Sb_
 
 <iframe src="https://www.youtube.com/embed/6kuVupeD9Lc" allowfullscreen="" loading="lazy"></iframe>
 
-[Check out my other videos here.](https://freshbrewrunclub.wordpress.com/category/youtube/)
+[Check out my other videos here.](/blog/)

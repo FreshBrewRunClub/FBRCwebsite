@@ -6,7 +6,7 @@ tags: ["alphafly","ekiden","Gear","leak","nike","run","runner","running","runnin
 
 First look at the Nike Alphafly Ekiden colorway, via [Protosofthegram](https://www.instagram.com/protosofthegram/) on Instagram.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/4220e-aplhaflu-ekiden.jpg?w=1024&amp;h=1011" alt="Nike Alphafly Ekiden" class="wp-image-486"><figcaption>Nike Alphafly Ekiden Colorway</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/4220e-aplhaflu-ekiden.jpg" alt="Nike Alphafly Ekiden" class="wp-image-486"><figcaption>Nike Alphafly Ekiden Colorway</figcaption></figure>
 
 Another flashy addition to the Alphafly lineup. No release date specified, stay tuned for updates!
 

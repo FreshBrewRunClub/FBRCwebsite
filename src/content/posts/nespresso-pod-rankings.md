@@ -6,9 +6,9 @@ tags: []
 
 ## The Official Fresh Brew Run Club Nespresso pod ratings
 
-Welcome to my Nespresso pod ratings. I love Nespresso pods. I love running. I love drinking Nespresso before I go for a run. So this post is my ongoing rankings of Nespresso pods as I attempt to try all the Vertuo pods. I am starting this journey in January 2023, and will continue to add to update this list as I add more pods. Be sure to check out my running vlog for my video reactions as I try each one. I also do [running shoe reviews](https://freshbrewrunclub.wordpress.com/category/gear/), so check that out as well!
+Welcome to my Nespresso pod ratings. I love Nespresso pods. I love running. I love drinking Nespresso before I go for a run. So this post is my ongoing rankings of Nespresso pods as I attempt to try all the Vertuo pods. I am starting this journey in January 2023, and will continue to add to update this list as I add more pods. Be sure to check out my running vlog for my video reactions as I try each one. I also do [running shoe reviews](/blog/), so check that out as well!
 
-<figure class="wp-block-image size-large is-resized"><img src="http://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/01/30688-screen-shot-2023-01-22-at-7.37.56-pm-1024x582-1.png" alt="Nespresso Intenso, the top ranked pod on my Nespresso Pod Rankings" class="wp-image-2217" width="629" height="357"><figcaption class="wp-element-caption">Nespresso Intenso</figcaption></figure>
+<figure class="wp-block-image size-large is-resized"><img src="/images/wp/2023/01/30688-screen-shot-2023-01-22-at-7.37.56-pm-1024x582-1.png" alt="Nespresso Intenso, the top ranked pod on my Nespresso Pod Rankings" class="wp-image-2217" width="629" height="357"><figcaption class="wp-element-caption">Nespresso Intenso</figcaption></figure>
 
 My ratings. Click the links to shop for each flavor.
 

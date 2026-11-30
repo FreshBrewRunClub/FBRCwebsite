@@ -10,7 +10,7 @@ I was planning on running the [Detroit Free Press Half Marathon](https://www.fre
 
 However, this will not be the first year I've run virtually. Last year, I ran the Freep Half and had a disaster of a race. Everything went wrong; instead of setting a new PR, I barely made it across the finish line. Not wanting to throw away months of training, I decided to run 13.1 miles on my own, one week later. So I ran at Dodge Park ([one of my favorite places to run](/blog/best-places-to-run-in-metro-detroit/)) and smashed my PR by several minutes. Running a race on your own might not seem as fun, but with some preparation, you can get great results. Here's how to run a virtual race.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/2e76d-post-race.png" alt="Picture of me after I ran a virtual race (half marathon) last year." class="wp-image-245" title="Picture of me after I ran a virtual half marathon."><figcaption>Post-virtual race proof of life photo.</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/2e76d-post-race.png" alt="Picture of me after I ran a virtual race (half marathon) last year." class="wp-image-245" title="Picture of me after I ran a virtual half marathon."><figcaption>Post-virtual race proof of life photo.</figcaption></figure>
 
 ### Plan your virtual race ahead of time
 

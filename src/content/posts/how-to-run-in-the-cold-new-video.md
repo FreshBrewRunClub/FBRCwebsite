@@ -6,7 +6,7 @@ tags: ["Advice","cold","cold weather","run","runner","running","running vlog","V
 
 ## A few simple tips to help you run in the cold
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/65088-youtube-thumbnail-episode-8.png?w=1024&amp;h=576" alt="Running in the cold" class="wp-image-748"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/65088-youtube-thumbnail-episode-8.png" alt="Running in the cold" class="wp-image-748"></figure>
 
 If you're anything like me, you dread running in cold weather. The freezing wind, the feeling of a wet shirt on my skin and the loss of feeling in my extremities all have driven me indoors in past winters. Until now. These tips on how to run in the cold will have you out on the beaten path again, no matter the temperature. Check out the latest video from Fresh Brew Run Club:
 
@@ -34,4 +34,4 @@ Just like the importance of warming up, it is also crucial to do a cool down. Wh
 
 That's just a few of my tips for how to run in the cold; do you have any of your own?
 
-Be sure to like and [subscribe](https://www.youtube.com/channel/UCCoonI_Sb_Tl_M2rWVUT4oQ) to Fresh Brew Run Club on YouTube, and [check out](https://freshbrewrunclub.wordpress.com/category/youtube/) a few of our other videos today!
+Be sure to like and [subscribe](https://www.youtube.com/channel/UCCoonI_Sb_Tl_M2rWVUT4oQ) to Fresh Brew Run Club on YouTube, and [check out](/blog/) a few of our other videos today!

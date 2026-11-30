@@ -8,7 +8,7 @@ tags: ["events","fun","funny","meet","run","runner","running","Track","unique"]
 
 In high school, we had a track meet that featured a relay event where the shot putters ran a 400 and the anchor runner had to eat a banana after crossing the finish line. Very exciting and loaded with potassium. Another high school had a track meet with [unique running events](https://www.athletic.net/TrackAndField/meet/352518/info), like mixed relays, relays with different lengths and even a mascot race.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/4687e-steven-lelham-atsaeoee8nk-unsplash.jpg?w=1024&amp;h=540" alt="Runners on a track" class="wp-image-307"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/4687e-steven-lelham-atsaeoee8nk-unsplash.jpg" alt="Runners on a track" class="wp-image-307"></figure>
 
 I love stuff like that. It's different, exciting and can bring together runners from different events. Here's my ideas for a few unique running events.
 

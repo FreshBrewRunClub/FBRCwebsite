@@ -8,7 +8,7 @@ tags: ["Advice","ettiquite","lane","pass","run","running","Track"]
 
 Forget that Zoom cooking class on Airbnb, as a society we need a good track etiquette lesson. I love running on the track. It gets my adrenaline going, as memories of close finishes and nervous anticipation from high school track meets come flooding back. But nothing subdues that energy like a [target="\_blank" rel="noreferrer noopener">me monster](<\<iframe src=>) who has no regard for their surroundings.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/f703d-track1.jpeg?w=1024&amp;h=498" alt="A high school track in Madison Heights, Michigan" class="wp-image-208" title="A high school track"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/f703d-track1.jpeg" alt="A high school track in Madison Heights, Michigan" class="wp-image-208" title="A high school track"></figure>
 
 There are rules, even if they are not officially posted on a rusty sign outside. The key to proper track etiquette boils down to one concept: respect. Applying a basic amount of respect will go a long way to ensuring everyone has a good time.
 
@@ -30,7 +30,7 @@ On the flipside, if someone is hogging the inside lane and you're flying like Ba
 
 While it would be fun to dust off the old Schwinn and treat your local track like a personal Olympic velodrome, but it's just a bad idea. First, the track is for runners and walkers, not Lance Armstrong wannabes. Bikes also bring a lot of wear and tear on the rubber surface of a track, which will cost you tax dollars in the long run, and cost me another twisted ankle. And finally, no one wants to run behind your spandexed rear end.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/5c461-pets.png?w=1024&amp;h=693" alt="Signs at a high school track that prohibit bicycles, roller blades and pets" class="wp-image-210"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/5c461-pets.png" alt="Signs at a high school track that prohibit bicycles, roller blades and pets" class="wp-image-210"></figure>
 
 #### A track isn't a concert venue
 
@@ -48,6 +48,6 @@ I realize the risk of criticizing doggos on Al Gore's internet, but people, leav
 
 A track is a shared, public space where people of all skill levels and motivations can come together and get their sweat on for free. Showing some basic self-awareness and respect is the key to practicing good track etiquette. Happy running!
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/49958-squat.png?w=1024&amp;h=751" alt="" class="wp-image-207"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/49958-squat.png" alt="" class="wp-image-207"></figure>
 
 Have some track tips? Complaints? Ideas? Drop a note in the comments!

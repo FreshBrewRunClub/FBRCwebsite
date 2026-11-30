@@ -4,7 +4,7 @@ date: 2023-01-28
 tags: ["active transportation","city running","community engagement","pedestrian safety","pedestrian-friendly streets","run","runner","runner safety measures","running","running in the city","running paths","running safety","street lighting","Urban Planning"]
 ---
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/5d7b0-running.jpeg?w=1024&amp;h=683" alt="Make Cities Safer for Runners" class="wp-image-2272"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/5d7b0-running.jpeg" alt="Make Cities Safer for Runners" class="wp-image-2272"></figure>
 
 ## Here are 7 ways cities can take steps to make it safer for runners, including:
 
@@ -20,4 +20,4 @@ Overall, cities can make it safer for runners by creating a more pedestrian-frie
 
 What are some things your city has done to improve safety for runners? Leave a comment below!
 
-Subscribe to the [Fresh Brew Run Club on YouTube](https://www.youtube.com/freshbrewrunclub), and learn about the club [here](https://freshbrewrunclub.wordpress.com/about/).
+Subscribe to the [Fresh Brew Run Club on YouTube](https://www.youtube.com/freshbrewrunclub), and learn about the club [here](/blog/).

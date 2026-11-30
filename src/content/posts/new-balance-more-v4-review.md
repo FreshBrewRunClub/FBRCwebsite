@@ -14,7 +14,7 @@ draft: false
 
 The New Balance More V4 is a cushioned shoe with a high stack height, sitting on top of the brand's Fresh FoamX midsole foam. This is a great long run shoe, but not the most versatile offering, even in the cushioned shoe market.
 
-![New Balance More V4](https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/9a5a1-img_7378.png?w=1024&h=768)
+![New Balance More V4](/images/wp/2023/08/9a5a1-img_7378.png)
 
 New Balance Fresh FoamX More V4
 
@@ -30,7 +30,7 @@ Previously, I was running in the [Nike Invincible 3](/blog/nike-zoomx-invincible
 
 The outsole of the More V4 is actually somewhat minimalist. Instead of a solid sheet or sections of outsole rubber, the shoe has a pattern of oval-like shapes on the forefoot and tow strips in each side of the heel. I think this is to save some weight, but it brings up some durability issues (which I will address later).
 
-![](https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/57837-img_7381.png?w=1024&h=768)
+![](/images/wp/2023/08/57837-img_7381.png)
 
 The shoe is pretty wide, especially in the forefoot. I'm a heel striker, so width in the heel area of the shoe is very important, as it helps to spread out the impact of a rock, stick or object that might cause an ankle sprain. Despite the heel area being split in two sections with a "valley" in between, I experienced no issues through 150 miles.
 
@@ -38,7 +38,7 @@ The shoe is pretty wide, especially in the forefoot. I'm a heel striker, so widt
 
 The midsole of the More V4 is one of the standout features, for better or worse. The midsole is made up of Fresh FoamX foam (not to be confused with ZoomX foam from Nike), which is New Balance's cushioned, lightweight foam. I found this foam to actually be somewhat dense and rigid, as opposed to the squishiness of the ZoomX foam. For me, this was a benefit, especially for long runs, where the density helped the foam keep its shape.
 
-![](https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/f936d-img_7384.png?w=1024&h=768)
+![](/images/wp/2023/08/f936d-img_7384.png)
 
 The shoe has a stack height of 34mm according to New Balance, but due to the sidewalls of the foam coming up above where your foot rests inside the shoe, the stack height looks much higher. It's still a pretty high stack shoe.
 
@@ -48,7 +48,7 @@ The shoe's rocker construction was a huge plus for me, as it helps me to roll th
 
 This was probably the most disappointing part of the shoe. There really wasn't anything special about the upper; it's pretty standard soft material on top and it runs pretty hot. I don't mind hot feet too much, but it was pretty noticeable in these shoes. The heel area has a sturdy material, which protects the achilles, and the inside of the shoe was comfy (but again, too hot). I think the laces were slightly shorter, but I used a runner's knot which can take up a lot of shoelace.
 
-![](https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/9a208-img_7379.png?w=768&h=1024)
+![](/images/wp/2023/08/9a208-img_7379.png)
 
 ## Durability
 
@@ -56,7 +56,7 @@ At the time of this review, I've run over 150 miles in this shoe. The upper and 
 
 The outsole is slightly concerning. Like I mentioned before, the outsole is not a solid sheet of rubber, but rather small pieces glued to the midsole, almost like individual honeycombs. The heel has held up, but the outsole parts near the middle of the shoe are worn down and starting to show wear on the actual midsole foam. I'd be curious to see what that looks like for a forefoot striker who puts a lot of pressure entirely on that area. I think this is a weight-saving measure, but it did appear to sacrifice some durability.
 
-![](https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/419cf-img_7382.png?w=1024&h=768)
+![](/images/wp/2023/08/419cf-img_7382.png)
 
 Wear on the forefoot foam
 

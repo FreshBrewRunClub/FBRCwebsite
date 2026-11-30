@@ -6,7 +6,7 @@ tags: ["car","dangerous","Power Rankings","road","run","runner","running","turn 
 
 ## Runners and cars must coexist, but not everyone plays nice. Here's my list of cars least likely to use a turn signal.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/5f3fa-photo-1415594445260-63e18261587e.jpg?w=1024&amp;h=683" alt="Cars with turn signals" class="wp-image-454"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/5f3fa-photo-1415594445260-63e18261587e.jpg" alt="Cars with turn signals" class="wp-image-454"></figure>
 
 Running can be hazardous. This summer alone, I twisted my ankle three separate times. I've seen runners pass out, fall down a muddy hill and get stung by hornets. But cars are another story. Runners must always look out for cars who don't stop, signal or even look at the road, because our chances against a two-ton machine aren't great.
 
@@ -32,6 +32,6 @@ Jeeps, man. What is it about these vehicles that just invites a level of automot
 
 Not sure what it is about the F-250 that empowers drivers to feel the need to put on a show of force on every single humble sidestreet, but these trucks are the definition of "just chill out, man." Between comically aggressive acceleration at green lights, "[coal](<\<iframe src=>)" and a complete lack of interest in the rules of the road, I just assume an F-250 is going to attempt to put me into the ditch and do a burnout on the way to getting groceries, or whatever mundane tasks that underutilized suburban trucks do in their spare time. Also, having a Punisher sticker on the back window also increases the likelihood of not using a turn signal to 100.00%.
 
-Stay safe out there, [runners](https://freshbrewrunclub.wordpress.com/).
+Stay safe out there, [runners](/).
 
 _Note: if you drive one of these cars, don't take it personally. Be the turn signal you want to see in the world._

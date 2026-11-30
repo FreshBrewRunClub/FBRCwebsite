@@ -8,4 +8,4 @@ Today's (super topical) video, I took some running trends and assigned a buy, se
 
 <iframe src="https://www.youtube.com/embed/ht9tQ1851iM" allowfullscreen="" loading="lazy"></iframe>
 
-[Watch my other videos here!](https://freshbrewrunclub.wordpress.com/category/youtube/)
+[Watch my other videos here!](/blog/)

@@ -14,7 +14,7 @@ In order to kick my [YouTube video quality](https://www.youtube.com/channel/UCCo
 
 In my previous videos, I was using my iPhone to capture footage during the run. While the iPhone is an incredible camera with many different uses, I found I was spending a lot of time setting things up; connecting the phone to the tripod, opening the camera, switching to video and repeating the process for every shot. This is no big deal when I'm just casually running, but now that I'm training for a 5K, I don't want to spend half of my run standing around setting up shots.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/0a18a-img_9934-1.jpg?w=1024&amp;h=682" alt="GoPro HERO9" class="wp-image-931" title="GoPro HERO9 Review"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/0a18a-img_9934-1.jpg" alt="GoPro HERO9" class="wp-image-931" title="GoPro HERO9 Review"></figure>
 
 The phone camera setup also means I had to run with a backpack, which is kind of bulky, especially on hotter runs.
 

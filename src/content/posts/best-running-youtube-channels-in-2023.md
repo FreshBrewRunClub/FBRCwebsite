@@ -8,7 +8,7 @@ tags: ["run","running","running vlog","Vlog","YouTube"]
 
 YouTube continues to explode in popularity as more and more people consume more and more content on a daily basis. As a runner, I'm always looking for exciting running content on YouTube. Now after years of "research" I put together a list of the best running YouTube channels for 2023.
 
-<figure class="wp-block-image size-large"><img src="http://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/04/bc86e-runnersonyt-1024x576-1.png" alt="" class="wp-image-2525"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/04/bc86e-runnersonyt-1024x576-1.png" alt="" class="wp-image-2525"></figure>
 
 Now, my criteria might be a little different than other more "traditional" running YouTube content. I'm looking for channels that do more than just explain how to stretch, which speed workouts to do or scream at the camera about fartleks. Instead, I'm valuing things like entertainment, humor, inspiration, honesty and production value. Some of these creators might not even consider themselves to be "running YouTubers" in the traditional sense, but that's what I think makes a few of them stand out from the plethora of running content on the web. In no particular order, here are a few of my favorites.
 

@@ -8,7 +8,7 @@ tags: ["Advice","build","DIY","home","how to","run","runner","running","tools","
 
 Some helpful advice for figuring out how to build a treadmill at home.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/25abc-treadmillnew.jpg?w=1024&amp;h=767" alt="How to build a treadmill" class="wp-image-584"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/25abc-treadmillnew.jpg" alt="How to build a treadmill" class="wp-image-584"></figure>
 
 ### How to Build a Treadmill Step 1: Arrival
 

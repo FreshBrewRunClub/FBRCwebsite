@@ -22,7 +22,7 @@ I wouldn't say there are any directly "bad" elements of this shoe, but the Nike 
 
 Overall, this was a great shoe. It prevented me from slipping, even when running downhill on a dusty path. It clearly protects your feet from rocks and obstacles you may encounter on tougher terrain. Plus, the colorways are pretty cool.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/847df-screen-shot-2022-04-19-at-7.29.35-pm.png?w=1024&amp;h=557" alt="Nike Pegasus Trail 3 Review" class="wp-image-1938"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/847df-screen-shot-2022-04-19-at-7.29.35-pm.png" alt="Nike Pegasus Trail 3 Review" class="wp-image-1938"></figure>
 
 What do you think? Have you run in the Nike Pegasus Trail 3? Let me know in the comments!
 

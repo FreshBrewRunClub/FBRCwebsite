@@ -8,9 +8,9 @@ tags: ["Gear","Leaks","next%","nike","nike vaporfly next%","Nike Vaporfly Next% 
 
 UPDATE No. 2: We have official images, via NikeTalk user TC1990. [More images here.](https://niketalk.com/threads/nike-zoom-vaporfly-elite-2017.660387/page-491#post-33985257)
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/6302b-vfn2-300-5.jpg?w=1024&amp;h=1024" alt="Nike Vaporfly 2" class="wp-image-684"><figcaption>Via NikeTalk (TC1990)</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/6302b-vfn2-300-5.jpg" alt="Nike Vaporfly 2" class="wp-image-684"><figcaption>Via NikeTalk (TC1990)</figcaption></figure>
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/7fa2a-vfn2-300-4.jpg?w=1024&amp;h=1024" alt="Nike Vaporfly 2" class="wp-image-685"><figcaption>Via NikeTalk (TC1990)</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/7fa2a-vfn2-300-4.jpg" alt="Nike Vaporfly 2" class="wp-image-685"><figcaption>Via NikeTalk (TC1990)</figcaption></figure>
 
 UPDATE: via [@protoshoes](https://www.instagram.com/protoshoes/) on Instagram, we now have a new look at the shoe, and a possible summer 2021 release date.
 
@@ -24,11 +24,11 @@ Over the past year and a half, the Nike Vaporfly Next% has played a massive role
 
 It now appears as if the next iteration of the shoe will be hitting shelves at some point in the near-ish future. The first appearance of the Nike Vaporfly Next% 2 came from the Twitter account [@TrackSneakLeaks](https://twitter.com/TrackSneakLeaks/status/1294143655951757312), showing an updated version:
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/5c83a-efw4yr5uwamql-u.jpg?w=1024&amp;h=576" alt="Nike Vaporfly Next% 2" class="wp-image-404"><figcaption>Via TrackSneakLeaks</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/5c83a-efw4yr5uwamql-u.jpg" alt="Nike Vaporfly Next% 2" class="wp-image-404"><figcaption>Via TrackSneakLeaks</figcaption></figure>
 
 Sneakleaks also mentioned the possibility of an "OG" colorway, which pays tribute to Eliud Kipchoge's first Breaking2 attempt:
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/88610-efw4yrxucaa1xmt.jpg?w=1024&amp;h=412" alt="Nike Vaporfly Next% 2" class="wp-image-407"><figcaption>Via TrackSneakLeaks</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/88610-efw4yrxucaa1xmt.jpg" alt="Nike Vaporfly Next% 2" class="wp-image-407"><figcaption>Via TrackSneakLeaks</figcaption></figure>
 
 Another post from the Instagram account [@Vaporflyers](https://www.instagram.com/vaporflyers/) gives us yet another look at they "Hyper Jade" colorway (along with a Hyper Jade colorway of the Nike Tempo Next%).
 
@@ -48,4 +48,4 @@ The shoe's ZoomX midsole with a carbon fiber plate appears to be the same as the
 
 ### Nike Vaporfly Next% 2 Release Date
 
-There has been no confirmed release date, but [stay tuned](https://freshbrewrunclub.wordpress.com/category/gear/) for updates!
+There has been no confirmed release date, but [stay tuned](/blog/) for updates!

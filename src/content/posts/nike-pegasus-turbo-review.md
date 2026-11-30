@@ -4,7 +4,7 @@ date: 2020-09-02
 tags: ["Gear","nike","nike pegasus turbo","pegasus","review","Reviews","run","runner","running","running shoes","shoes"]
 ---
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/c115c-img_5266.jpg?w=1024&amp;h=683" alt="Nike Pegasus Turbo on foot" class="wp-image-270" title="Nike Pegasus Turbo on foot"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/c115c-img_5266.jpg" alt="Nike Pegasus Turbo on foot" class="wp-image-270" title="Nike Pegasus Turbo on foot"></figure>
 
 ## Here's why Nike Pegasus Turbo is my favorite shoe of all time; a review.
 
@@ -18,7 +18,7 @@ Deion Sanders once famously stated, “If you look good, you feel good, and if y
 
 Nike went all out with the colorways on this shoe, from the original "hot punch" to [all](https://www.fitmysole.com/wp-content/uploads/2019/09/Buy-Nike-Zoom-Pegasus-35-Turbo-Chinese-New-Year-White-Red-Gold-5.jpg) [kinds](https://images.solecollector.com/complex/images/c_crop,h_1012,w_2000,x_0,y_680/c_fill,dpr_2.0,f_auto,fl_lossy,q_auto,w_680/pjlgxl4uqwzasgh4dcpe/nike-zoom-pegasus-turbo-berlin-av7005-001-5) of [unique](https://i.pinimg.com/originals/c1/a0/d8/c1a0d8c23291b7d4034595b4005c2e1e.jpg) [colorways](https://www.runnerinn.com/f/13686/136864493_4/nike-zoom-pegasus-35-turbo.jpg) not commonly associated with trainers.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/16146-img_5253.jpg?w=1024&amp;h=683" alt="Nike Pegasus Turbo" class="wp-image-271"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/16146-img_5253.jpg" alt="Nike Pegasus Turbo" class="wp-image-271"></figure>
 
 ### The feel
 
@@ -26,13 +26,13 @@ These are the most comfortable shoes I've ever run in. They are a very light sho
 
 This shoe is the perfect mix of something supportive enough to be an everyday shoe, but also light enough to be something worthy of race day. In a world of increasingly specialized shoes for different distances and events, this shoe is a rare Swiss Army Knife.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/de56e-img_5258.jpg?w=1024&amp;h=683" alt="Nike Pegasus Turbo" class="wp-image-272"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/de56e-img_5258.jpg" alt="Nike Pegasus Turbo" class="wp-image-272"></figure>
 
 ### The durability?
 
 If there's one downside to this shoe, it is the durability. While I can easily get 400+ miles on the regular Pegasus, the Turbo starts to break down around the 300 mile mark. The most noticeable area is the outsole, which tends to wear down quickly, depending on where you strike your foot. I'm a heel striker (currently working on changing that), so I wore down the heel area first. And once you burn through the outsole rubber, the ZoomX foam gets chewed up pretty fast. Otherwise, the seams, laces insole and upper held together very well.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/a8185-img_5278.jpg?w=1024&amp;h=683" alt="" class="wp-image-275"><figcaption>300 miles worth of wear.</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/a8185-img_5278.jpg" alt="" class="wp-image-275"><figcaption>300 miles worth of wear.</figcaption></figure>
 
 ### The Pegasus Turbo 2
 
@@ -44,6 +44,6 @@ It turns out the Turbo 2 would be the last of the Turbo models. Nike has no plan
 
 Until that replacement comes, I plan on continuing to re-up on the original Turbo, thanks to the [secondary market](https://stockx.com/nike-zoom-pegasus-turbo-wolf-grey-hot-punch). While I have also enjoyed the [Nike Miler](/blog/nike-react-miler-first-run-review/), I have yet to find a shoe with the flexibility of the Turbo. My Nike Pegasus Turbo review may be two years too late, but the shoe still holds a special place on my feet in 2020.
 
-<figure class="wp-block-image size-large"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/b4059-img_5249.jpg?w=1024&amp;h=683" alt="Nike Pegasus Turbo" class="wp-image-273"></figure>
+<figure class="wp-block-image size-large"><img src="/images/wp/2023/08/b4059-img_5249.jpg" alt="Nike Pegasus Turbo" class="wp-image-273"></figure>
 
 Have you run in the Pegasus Turbo before? Leave your review in the comments!

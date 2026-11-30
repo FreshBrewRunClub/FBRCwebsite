@@ -10,7 +10,7 @@ tags: ["COVID","COVID-19","pandemic","races","run","running"]
 
 Well, my gym was closed for renovations for months, then the pandemic hit. Not only did it keep my gym closed, but it cancelled the race I was planning on running. Instead of giving up, I decided to run a half marathon [on my own](/blog/how-to-run-a-virtual-race/) in the fall. So after a long summer of training, I did it. Here's my observations from my pandemic half-marathon.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/a42d4-running.png" alt="Running a race during a pandemic." class="wp-image-354"><figcaption>En route to a PR.</figcaption></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/a42d4-running.png" alt="Running a race during a pandemic." class="wp-image-354"><figcaption>En route to a PR.</figcaption></figure>
 
 ### 1\. I miss crowds
 
@@ -52,4 +52,4 @@ Something you don't often see on the course of a big race; sticks on the ground 
 
 I considered just taking the year off and running at a leisurely pace all summer, not training for anything. But I'm glad I chose to try and run a race. Not only did I get my PR, but it kept me motivated to run in one of the hottest summers I can remember. Even though I would have much rather run the wide open streets of Detroit, surrounded by cheering crowds the entire time, I stayed motivated and ran my pandemic half-marathon.
 
-<figure class="wp-block-image size-large is-style-default"><img src="https://freshbrewrunclub.wordpress.com/wp-content/uploads/2023/08/a6b13-running-race.jpg" alt="" class="wp-image-355"></figure>
+<figure class="wp-block-image size-large is-style-default"><img src="/images/wp/2023/08/a6b13-running-race.jpg" alt="" class="wp-image-355"></figure>
