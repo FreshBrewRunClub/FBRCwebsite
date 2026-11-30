@@ -56,5 +56,8 @@ const isActive = (href: string) => href === '/' ? rel === '/' : rel.startsWith(h
       </span>
     </div>
   </footer>
+  {site.cloudflareAnalyticsToken && (
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.cloudflareAnalyticsToken })}></script>
+  )}
 </body>
 </html>

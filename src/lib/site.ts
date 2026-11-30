@@ -16,6 +16,7 @@ export default {
   contactFormEndpoint: data.contactFormEndpoint ?? '',
   // Accept "pub-123", "ca-pub-123" or just the digits.
   adsenseClientId: pub ? 'ca-pub-' + pub.replace(/^(ca-)?pub-/, '') : '',
+  cloudflareAnalyticsToken: String(data.cloudflareAnalyticsToken ?? '').trim(),
   adsenseSlots: {
     home: data.adsenseSlots?.home ?? '',
     post: data.adsenseSlots?.post ?? '',
