@@ -18,6 +18,7 @@ items:
   - name: New Balance SC Elite V5 (Racing & Long Runs)
     link: https://stockx.com/new-balance-fuelcell-supercomp-elite-v5-urgent-red
     store: StockX
+    image: /images/uploads/Screenshot 2026-12-08 at 2.27.33 PM.png
     note: >-
       My go-to racing shoe that I also loved for long runs. This is a great mix
       of speed and comfort. While it might not be the fastest shoe on the
