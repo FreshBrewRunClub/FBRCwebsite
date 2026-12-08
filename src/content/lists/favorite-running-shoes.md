@@ -24,4 +24,3 @@ items:
       of speed and comfort. While it might not be the fastest shoe on the
       market, it's great for runners in the 3 to 3:30 marathon range.
 ---
-Optional intro text for the list goes here.
