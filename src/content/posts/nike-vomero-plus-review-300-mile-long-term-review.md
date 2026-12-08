@@ -4,9 +4,7 @@ date: 2026-12-08
 description: >-
   After 300+ miles, the Nike Vomero Plus has held up better than most Nikes I've
   run in, with only minor heel wear on the outsole and a midsole that's still
-  comfortable and bouncy. My one complaint is the heel collar, which has no
-  reinforcement and wore through. It's a soft, durable daily trainer, and I'll
-  be buying it again.
+  comfortable and bouncy. 
 cover: /images/uploads/06 Side profile after 300 miles.jpg
 tags:
   - Shoe Reviews, Nike
