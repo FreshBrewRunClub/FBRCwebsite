@@ -55,6 +55,7 @@ content:
       - { name: title, label: Site title, type: string }
       - { name: tagline, label: Tagline, type: string }
       - { name: intro, label: Home page intro, type: text }
+      - { name: productsLabel, label: Products section name (menu and headings), type: string }
       - { name: youtubeUrl, label: YouTube URL, type: string }
       - { name: youtubeChannelId, label: YouTube channel ID, type: string }
       - { name: instagramUrl, label: Instagram URL, type: string }
@@ -69,7 +70,7 @@ content:
         fields:
           - { name: home, label: Home page, type: string }
           - { name: post, label: Blog posts, type: string }
-          - { name: products, label: Gear lists, type: string }
+          - { name: products, label: Product lists, type: string }
 
 settings:
   content:

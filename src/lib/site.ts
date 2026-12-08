@@ -12,6 +12,7 @@ export default {
   youtubeChannelId: data.youtubeChannelId ?? '',
   instagramUrl: data.instagramUrl ?? '',
   stravaUrl: data.stravaUrl ?? '',
+  productsLabel: String(data.productsLabel ?? '').trim() || 'Recommended Products',
   contactEmail: data.contactEmail ?? '',
   contactFormEndpoint: data.contactFormEndpoint ?? '',
   // Accept "pub-123", "ca-pub-123" or just the digits.
