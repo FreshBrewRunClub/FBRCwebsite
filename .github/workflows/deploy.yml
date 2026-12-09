@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 11 * * *'   # daily rebuild so "Latest videos" stays current
+    - cron: '17 * * * *'   # hourly rebuild so new YouTube videos show up within about an hour
   workflow_dispatch:
 
 permissions:
